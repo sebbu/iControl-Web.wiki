@@ -19,7 +19,7 @@ General Structure of the JSON file:
   "3D_Touch": {
     "contextMenuLabel1": "All Off",
     "contextMenuIcon1": "Prohibit",
-    "contextMenuCmd1": "http://cmd1ContextAllOff"
+    "contextMenuCmd1": "http://1.1.1.1:2026/cmd1ContextAllOff"
   },
   "pagesWatch": [
     {
@@ -32,7 +32,7 @@ General Structure of the JSON file:
         {
           "contextMenuLabel1": "All Off",
           "contextMenuIcon1": "Decline",
-          "contextMenuCmd1": "http://cmd1MContextAllOff"
+          "contextMenuCmd1": "http://1.1.1.1:2026/cmd1MContextAllOff"
         },
         {
           "_comment": "This is the first screen on watch."
