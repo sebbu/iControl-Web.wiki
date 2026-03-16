@@ -1,4 +1,4 @@
-> JSON Configuration in Detail
+> ## JSON Configuration in Detail
 > It is highly recommended to use a JSON editor. If you do not want to use it for editing, you should use it for a syntax check. The app will silently fail on syntax errors or might even crash.
 
 ## General Structure
