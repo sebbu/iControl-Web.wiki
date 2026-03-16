@@ -1,1 +1,2 @@
 Welcome to the iControl-Web wiki!
+[IControl-Web](https://apps.apple.com/us/app/icontrol-web-http-remote/id580659303) the app iControl Web can be used for any home automation system which supports http. The app can also be used to use IFTTT from Apple watch. You can call any URL with an appropriate sized button on any of your devices (iPhone, iPad or Apple Watch). The screens can be configured according to your needs using a json file via iTunes file sharing. The only app at the moment (2026) that works stably.
