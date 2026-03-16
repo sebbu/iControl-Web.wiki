@@ -1,3 +1,3 @@
-- [Home](Home)
-- [Configuration](Configuration)
-- [Controls](Controls)
+# - [Home](Home)
+# - [Configuration](Configuration)
+# - [Controls](Controls)
