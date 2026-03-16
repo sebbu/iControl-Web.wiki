@@ -47,3 +47,59 @@ General Structure of the JSON file:
   ]
 }
 ```
+
+## Apple Watch Controls
+For the Apple watch there are 2 `"sizeType"` of button sizes, a "label" and a sub page to choose from. The buttons must be of `"sizeType"`:
+
+* large: is one button in a row
+* medium: are two buttons in a row
+
+For every `"sizeType"` of buttons you need to specify the exact number of button labels and commands. As screen size is limited there is no headline by default, but you can specify a `"label"` for instead. Large buttons, labels and sub pages can have a colored dot in front: `"color"` **(yellow, orange, purple, green, cyan, blue, clear, none)** where `"none"` is like no color and `"clear"` is also no color but the button is indented.
+
+Here is an example for the medium size button (it does not take a color):
+```json
+{
+  "sizeType": "medium",
+  "button1": "on",
+  "cmd1": "http://1.1.1.1:2026/cmd1Mon",
+  "button2": "off ️",
+  "cmd2": "http://1.1.1.1:2026/cmd2Moff"
+}
+```
+
+For a **sub page** you have to specify a `"subPageLabel"` and you can specify a `"color"`. The label and color are also used on the sub page as headline which is underlined with the color. It also has a `"controls"` array for buttons, labels and sub pages.
+
+Here is an example for a sub page:
+```json
+{
+  "subPageLabel": "Other",
+  "color": "green",
+  "controls": [
+    {
+      "sizeType": "large",
+      "button1": "on",
+      "cmd1": "http://1.1.1.1:2026/cmd1Mon",
+      "color": "orange"
+    }
+  ]
+}
+```
+
+On every page and subpage, it is possible to define up to four context menu items individually. It is reached with a force touch. Possible use cases are
+
+* controls which have an impact (i.e. a garage door should not be opened/closed by accident)
+* scene controls which have a meaning for all controls (i.e. turn all lights off for this room)
+
+A context menu entry must have a label, a command and an icon. The names of the icons are predefined by Apple as [WKMenuItemIcon](https://developer.apple.com/documentation/watchkit/wkmenuitemicon). Simply use the short strings (i.e. Accept, Play, Pause, More, ...).
+
+You must specify at most one context menu part for a each page. Here is an example with 2 buttons:
+```json
+{
+  "contextMenuLabel1": "All Off",
+  "contextMenuIcon1": "Decline",
+  "contextMenuCmd1": "http://1.1.1.1:2026/cmd1MContextAllOff",
+  "contextMenuLabel2": "All On",
+  "contextMenuIcon2": "Accept",
+  "contextMenuCmd2": "http://1.1.1.1:2026/cmd2MContextAllOn"
+}
+```
